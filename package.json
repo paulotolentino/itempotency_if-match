@@ -1,0 +1,16 @@
+{
+  "name": "demo-api-consistency",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Demos for Idempotency (POST) and Optimistic Concurrency (ETag/If-Match)",
+  "scripts": {
+    "start:orders:naive": "node src/orders-naive.js",
+    "start:orders:idempotent": "node src/orders-idempotent.js",
+    "start:users:naive": "node src/users-naive.js",
+    "start:users:etag": "node src/users-etag.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
